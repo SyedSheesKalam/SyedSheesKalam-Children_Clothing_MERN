@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pochuk: Bachon ke Kapron ki Website (MERN)
 
 ## Zaroorat
@@ -41,3 +42,7 @@ Kisi Node hosting (masalan Render) par:
 
 ## Abhi shamil nahi
 Online payment (JazzCash, Easypaisa, card), image upload, password reset, email/SMS.
+=======
+# SyedSheesKalam-Children_Clothing_MERN
+Children clothing store built using MERN
+>>>>>>> 08868211f4bdb572282c10c6c0dd2bf14cda57a5
