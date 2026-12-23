@@ -1,48 +1,69 @@
-<<<<<<< HEAD
-# Pochuk: Bachon ke Kapron ki Website (MERN)
+# Pochuk - Children Clothing MERN Store
 
-## Zaroorat
-- Node.js 20 ya naya: https://nodejs.org
-- MongoDB: apne computer par MongoDB Community Server, ya free MongoDB Atlas (https://www.mongodb.com/atlas)
+Pochuk is a MERN children's clothing store built with React, Vite, Express, and MongoDB.
 
-## Chalane ka tareeqa
-1. ZIP extract karein aur `pochuk` folder VS Code mein kholein.
-2. `server/.env.example` ko copy karke `server/.env` banayein. Phir us mein:
-   - `MONGO_URI`: local ho to waisa hi rehne dein; Atlas ho to apna connection string
-   - `JWT_SECRET`: koi lamba random text
-   - `ADMIN_EMAIL` aur `ADMIN_PASSWORD`: apna admin login
-3. Terminal mein:
-       npm run install-all
-       npm run seed
-       npm run dev
-4. Browser mein kholein: http://localhost:5173
+## Live website
+
+https://pochuk.vercel.app
 
 ## Features
-- Animated background (gubbare, sitare, bubbles) aur rang badalta gradient
-- Home, Shop (search, category, price sort), Product detail, Cart
-- Sign up / Login (JWT, hashed password)
-- Cash on Delivery order, stock khud kam hota hai
-- My Orders
-- Admin panel: product add/edit/delete, order status (Cancel par stock wapas)
 
-## Apni tasveerein
-Admin panel mein product ke "Image URL" mein apni photo ka link dalein.
-Link na ho to rangeen drawing dikhti hai.
+- Animated colorful storefront
+- Product search, category filtering, and price sorting
+- Product detail pages
+- Shopping cart
+- Sign up and login with JWT
+- Cash-on-delivery orders
+- Automatic stock updates
+- Customer order history
+- Admin product and order management
 
-## Online (live) karna
-Kisi Node hosting (masalan Render) par:
-- Build command: `npm run install-all && npm run build`
-- Start command: `npm start`
-- Environment variables: `MONGO_URI`, `JWT_SECRET`
-- Database mein products aur admin dalne ke liye apne computer se Atlas wali `MONGO_URI` ke saath `npm run seed` chalayein.
+## Local development
 
-## Folders
-    server/  Express API, models, routes, seed
-    client/  React (Vite): pages, components, styles
+Requirements:
 
-## Abhi shamil nahi
-Online payment (JazzCash, Easypaisa, card), image upload, password reset, email/SMS.
-=======
-# SyedSheesKalam-Children_Clothing_MERN
-Children clothing store built using MERN
->>>>>>> 08868211f4bdb572282c10c6c0dd2bf14cda57a5
+- Node.js 20 or newer
+- MongoDB Community Server or MongoDB Atlas
+
+1. Install dependencies:
+
+   ```bash
+   npm run install-all
+   ```
+
+2. Create `server/.env` from `server/.env.example`.
+3. Set `MONGO_URI`, `JWT_SECRET`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD`.
+4. Seed and start the project:
+
+   ```bash
+   npm run seed
+   npm run dev
+   ```
+
+Open `http://localhost:5173`.
+
+## Vercel deployment
+
+The project includes Vercel configuration for the React frontend and Express API.
+
+Required Vercel environment variables:
+
+- `MONGO_URI`
+- `JWT_SECRET`
+- `ADMIN_EMAIL`
+- `ADMIN_PASSWORD`
+
+Deploy with:
+
+```bash
+npx vercel deploy --prod
+```
+
+For MongoDB Atlas, allow network access from `0.0.0.0/0` and use an Atlas connection string.
+
+## Project structure
+
+- `client/` - React and Vite frontend
+- `server/` - Express API, MongoDB models, routes, and seed script
+- `api/index.js` - Vercel serverless Express entry point
+- `vercel.json` - Vercel build and routing configuration
